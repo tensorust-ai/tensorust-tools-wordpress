@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tensorust-tools/tfr-map",
+	"title": "Drone TFR Map",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "Map of current FAA temporary flight restrictions with a point check.",
+	"keywords": [
+		"tensorust",
+		"drone",
+		"tfr",
+		"faa",
+		"airspace"
+	],
+	"textdomain": "tensorust-tools",
+	"attributes": {
+		"lat": {
+			"type": "number",
+			"default": 39.5
+		},
+		"lon": {
+			"type": "number",
+			"default": -98.35
+		},
+		"zoom": {
+			"type": "number",
+			"default": 4
+		},
+		"height": {
+			"type": "number",
+			"default": 480
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "tensorust-tools-blocks",
+	"style": "tensorust-tools"
+}

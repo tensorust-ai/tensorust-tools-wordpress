@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tensorust-tools/embed",
+	"title": "Tensorust Tool Embed",
+	"category": "widgets",
+	"icon": "admin-tools",
+	"description": "Embed a free tool from tools.tensorust.com.",
+	"keywords": [
+		"tensorust",
+		"embed",
+		"token counter",
+		"sbom"
+	],
+	"textdomain": "tensorust-tools",
+	"attributes": {
+		"tool": {
+			"type": "string",
+			"default": "llm-cost"
+		},
+		"height": {
+			"type": "number",
+			"default": 640
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "tensorust-tools-blocks",
+	"style": "tensorust-tools"
+}

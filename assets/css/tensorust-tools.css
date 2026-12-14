@@ -1,0 +1,25 @@
+/* Tensorust Tools: light styles that inherit the theme's fonts and colors. */
+.tensorust-tools { margin: 1.5em 0; }
+.tensorust-tools__scroll { overflow-x: auto; }
+.tensorust-tools__table { width: 100%; border-collapse: collapse; font-size: 0.92em; }
+.tensorust-tools__table th,
+.tensorust-tools__table td { padding: 0.4em 0.6em; border-bottom: 1px solid rgba(127, 127, 127, 0.3); text-align: left; }
+.tensorust-tools__table td:nth-child(n+3) { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tensorust-tools__filter { max-width: 20em; }
+.tensorust-tools__note,
+.tensorust-tools__hint { font-size: 0.85em; opacity: 0.8; }
+.tensorust-tools__error { color: #b71c1c; }
+.tensorust-tools__credit { font-size: 0.8em; opacity: 0.75; margin-top: 0.5em; }
+.tensorust-tools__calc input,
+.tensorust-tools__calc select { max-width: 100%; }
+.tensorust-tools__totals { display: grid; grid-template-columns: max-content 1fr; gap: 0.25em 1em; }
+.tensorust-tools__totals dt { font-weight: 600; }
+.tensorust-tools__totals dd { margin: 0; font-variant-numeric: tabular-nums; }
+.tensorust-tools__verdict { font-weight: 600; padding: 0.5em 0.75em; border-left: 4px solid; }
+.tensorust-tools__verdict--hit { border-color: #c62828; }
+.tensorust-tools__verdict--possible,
+.tensorust-tools__verdict--review { border-color: #ef6c00; }
+.tensorust-tools__verdict--clear,
+.tensorust-tools__verdict--no-match { border-color: #2e7d32; }
+.tensorust-tools__map { width: 100%; border-radius: 6px; z-index: 0; }
+.tensorust-tools--embed iframe { display: block; border-radius: 8px; }

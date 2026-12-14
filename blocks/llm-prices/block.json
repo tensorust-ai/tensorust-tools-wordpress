@@ -1,0 +1,40 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tensorust-tools/llm-prices",
+	"title": "LLM API Price Table",
+	"category": "widgets",
+	"icon": "money-alt",
+	"description": "Live input, output and cached-input prices for LLM APIs.",
+	"keywords": [
+		"tensorust",
+		"llm",
+		"price",
+		"openai",
+		"anthropic"
+	],
+	"textdomain": "tensorust-tools",
+	"attributes": {
+		"provider": {
+			"type": "string",
+			"default": ""
+		},
+		"limit": {
+			"type": "number",
+			"default": 50
+		},
+		"search": {
+			"type": "boolean",
+			"default": true
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "tensorust-tools-blocks",
+	"style": "tensorust-tools"
+}

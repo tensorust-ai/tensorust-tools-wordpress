@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tensorust-tools/llm-calculator",
+	"title": "LLM Cost Calculator",
+	"category": "widgets",
+	"icon": "calculator",
+	"description": "Estimate per-request, daily and monthly LLM API cost.",
+	"keywords": [
+		"tensorust",
+		"llm",
+		"cost",
+		"calculator",
+		"tokens"
+	],
+	"textdomain": "tensorust-tools",
+	"attributes": {
+		"model": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	},
+	"editorScript": "tensorust-tools-blocks",
+	"style": "tensorust-tools"
+}
